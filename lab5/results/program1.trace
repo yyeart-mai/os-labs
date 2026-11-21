@@ -1,0 +1,64 @@
+14:49:30.555368 execve("./build/program1", ["./build/program1"], 0xffffe46bf538 /* 23 vars */) = 0 <0.000296>
+14:49:30.555935 brk(NULL)               = 0xaf148816a000 <0.000039>
+14:49:30.556048 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfbf809fbc000 <0.000044>
+14:49:30.556155 readlinkat(AT_FDCWD</home/ubuntu/lab5>, "/proc/self/exe", "/home/ubuntu/lab5/build/program1", 4096) = 32 <0.000088>
+14:49:30.559740 faccessat(AT_FDCWD</home/ubuntu/lab5>, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory) <0.000031>
+14:49:30.559843 openat(AT_FDCWD</home/ubuntu/lab5>, "/home/ubuntu/lab5/build/libimpl1.so", O_RDONLY|O_CLOEXEC) = 3</home/ubuntu/lab5/build/libimpl1.so> <0.000054>
+14:49:30.559971 read(3</home/ubuntu/lab5/build/libimpl1.so>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\350\r\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0 \0\37\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\360\375\0\0\0\0\0\0\360\375\1\0\0\0\0\0\360\375\1\0\0\0\0\08\2\0\0\0\0\0\0@\2\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\0\376\0\0\0\0\0\0\0\376\1\0\0\0\0\0\0\376\1\0\0\0\0\0\300\1\0\0\0\0\0\0\300\1\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000037>
+14:49:30.560061 fstat(3</home/ubuntu/lab5/build/libimpl1.so>, {st_mode=S_IFREG|0775, st_size=71144, ...}) = 0 <0.000067>
+14:49:30.560848 mmap(NULL, 196656, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfbf809f52000 <0.000080>
+14:49:30.560979 mmap(0xfbf809f60000, 131120, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/ubuntu/lab5/build/libimpl1.so>, 0) = 0xfbf809f60000 <0.000049>
+14:49:30.561068 munmap(0xfbf809f52000, 57344) = 0 <0.000034>
+14:49:30.561138 munmap(0xfbf809f81000, 4144) = 0 <0.000035>
+14:49:30.561206 mprotect(0xfbf809f61000, 122880, PROT_NONE) = 0 <0.000032>
+14:49:30.561271 mmap(0xfbf809f7f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</home/ubuntu/lab5/build/libimpl1.so>, 0xf000) = 0xfbf809f7f000 <0.000035>
+14:49:30.561374 close(3</home/ubuntu/lab5/build/libimpl1.so>) = 0 <0.000041>
+14:49:30.561461 openat(AT_FDCWD</home/ubuntu/lab5>, "/home/ubuntu/lab5/build/libc.so.6", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory) <0.000033>
+14:49:30.561540 openat(AT_FDCWD</home/ubuntu/lab5>, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3</etc/ld.so.cache> <0.000030>
+14:49:30.561611 fstat(3</etc/ld.so.cache>, {st_mode=S_IFREG|0644, st_size=23295, ...}) = 0 <0.000028>
+14:49:30.561681 mmap(NULL, 23295, PROT_READ, MAP_PRIVATE, 3</etc/ld.so.cache>, 0) = 0xfbf809fb6000 <0.000050>
+14:49:30.561780 close(3</etc/ld.so.cache>) = 0 <0.000054>
+14:49:30.561897 openat(AT_FDCWD</home/ubuntu/lab5>, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libc.so.6> <0.000047>
+14:49:30.562014 read(3</usr/lib/aarch64-linux-gnu/libc.so.6>, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0\6\0\0\0\4\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\0\0\0\0\0\0\0000\2\0\0\0\0\0\0000\2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\3\0\0\0\4\0\0\0000a\26\0\0\0\0\0000a\26\0\0\0\0\0000a\26\0\0\0\0\0\33\0\0\0\0\0\0\0\33\0\0\0\0\0\0\0\10\0\0\0\0\0\0\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\201\237\31\0\0\0\0\0\201\237\31\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\0\321\31\0\0\0\0\0\0\321\32\0\0\0\0\0"..., 832) = 832 <0.000026>
+14:49:30.562091 fstat(3</usr/lib/aarch64-linux-gnu/libc.so.6>, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0 <0.000036>
+14:49:30.562165 mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfbf809d92000 <0.000036>
+14:49:30.562233 mmap(0xfbf809da0000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0) = 0xfbf809da0000 <0.000039>
+14:49:30.562314 munmap(0xfbf809d92000, 57344) = 0 <0.000053>
+14:49:30.562407 munmap(0xfbf809f5e000, 8080) = 0 <0.000033>
+14:49:30.562484 mprotect(0xfbf809f3a000, 77824, PROT_NONE) = 0 <0.000060>
+14:49:30.562591 mmap(0xfbf809f4d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libc.so.6>, 0x19d000) = 0xfbf809f4d000 <0.000029>
+14:49:30.562678 mmap(0xfbf809f52000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xfbf809f52000 <0.000043>
+14:49:30.562783 close(3</usr/lib/aarch64-linux-gnu/libc.so.6>) = 0 <0.000041>
+14:49:30.562891 openat(AT_FDCWD</home/ubuntu/lab5>, "/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3</usr/lib/aarch64-linux-gnu/libm.so.6> <0.000087>
+14:49:30.563071 read(3</usr/lib/aarch64-linux-gnu/libm.so.6>, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\08\1\t\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0\1\0\0\0\5\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\210J\10\0\0\0\0\0\210J\10\0\0\0\0\0\0\0\1\0\0\0\0\0\1\0\0\0\6\0\0\0\0\375\10\0\0\0\0\0\0\375\t\0\0\0\0\0\0\375\t\0\0\0\0\0\f\3\0\0\0\0\0\0\30\3\0\0\0\0\0\0\0\0\1\0\0\0\0\0\2\0\0\0\6\0\0\0\20\375\10\0\0\0\0\0\20\375\t\0\0\0\0\0\20\375\t\0\0\0\0\0 \2\0\0\0\0\0\0 \2\0\0\0\0\0\0\10\0\0\0\0\0\0\0\4\0\0\0\4\0\0\0\310\1\0\0\0\0\0\0\310\1\0\0\0\0\0\0"..., 832) = 832 <0.000047>
+14:49:30.563179 fstat(3</usr/lib/aarch64-linux-gnu/libm.so.6>, {st_mode=S_IFREG|0644, st_size=591800, ...}) = 0 <0.000039>
+14:49:30.563280 mmap(NULL, 720920, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xfbf809cef000 <0.000040>
+14:49:30.563393 mmap(0xfbf809cf0000, 655384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libm.so.6>, 0) = 0xfbf809cf0000 <0.000044>
+14:49:30.563483 munmap(0xfbf809cef000, 4096) = 0 <0.000024>
+14:49:30.563546 munmap(0xfbf809d91000, 57368) = 0 <0.000028>
+14:49:30.563608 mprotect(0xfbf809d75000, 106496, PROT_NONE) = 0 <0.000030>
+14:49:30.563674 mmap(0xfbf809d8f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3</usr/lib/aarch64-linux-gnu/libm.so.6>, 0x8f000) = 0xfbf809d8f000 <0.000030>
+14:49:30.563777 close(3</usr/lib/aarch64-linux-gnu/libm.so.6>) = 0 <0.000034>
+14:49:30.563867 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfbf809fb4000 <0.000049>
+14:49:30.563961 set_tid_address(0xfbf809fb40f0) = 3374 <0.000036>
+14:49:30.564042 set_robust_list(0xfbf809fb4100, 24) = 0 <0.000037>
+14:49:30.564145 rseq(0xfbf809fb4740, 0x20, 0, 0xd428bc00) = 0 <0.000030>
+14:49:30.564285 mprotect(0xfbf809f4d000, 12288, PROT_READ) = 0 <0.000040>
+14:49:30.564400 mprotect(0xfbf809d8f000, 4096, PROT_READ) = 0 <0.000037>
+14:49:30.564475 mprotect(0xfbf809f7f000, 4096, PROT_READ) = 0 <0.000036>
+14:49:30.564589 mprotect(0xaf145008f000, 4096, PROT_READ) = 0 <0.000052>
+14:49:30.564700 mprotect(0xfbf809fc1000, 8192, PROT_READ) = 0 <0.000042>
+14:49:30.564810 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0 <0.000036>
+14:49:30.564922 munmap(0xfbf809fb6000, 23295) = 0 <0.000033>
+14:49:30.565015 fstat(1</home/ubuntu/lab5/results/program1.stdout>, {st_mode=S_IFREG|0664, st_size=0, ...}) = 0 <0.000031>
+14:49:30.565108 getrandom("\x27\xb0\x20\xfd\xf9\x91\x7b\x78", 8, GRND_NONBLOCK) = 8 <0.000034>
+14:49:30.565180 brk(NULL)               = 0xaf148816a000 <0.000034>
+14:49:30.565250 brk(0xaf148818b000)     = 0xaf148818b000 <0.000033>
+14:49:30.565335 write(1</home/ubuntu/lab5/results/program1.stdout>, "Using implementation \342\204\2261\n", 26) = 26 <0.000066>
+14:49:30.565460 fstat(0</home/ubuntu/lab5/results/program1.input>, {st_mode=S_IFREG|0664, st_size=12, ...}) = 0 <0.000033>
+14:49:30.565549 read(0</home/ubuntu/lab5/results/program1.input>, "2 2\n1 0 0.1\n", 4096) = 12 <0.000036>
+14:49:30.565644 write(1</home/ubuntu/lab5/results/program1.stdout>, "2.25\n", 5) = 5 <0.000039>
+14:49:30.565782 write(1</home/ubuntu/lab5/results/program1.stdout>, "-0.0499583483\n", 14) = 14 <0.000035>
+14:49:30.565870 read(0</home/ubuntu/lab5/results/program1.input>, "", 4096) = 0 <0.000029>
+14:49:30.565944 exit_group(0)           = ?
+14:49:30.566082 +++ exited with 0 +++

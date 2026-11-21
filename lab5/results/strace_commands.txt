@@ -1,0 +1,13 @@
+strace -tt -T -yy -s 256 \
+  -o results/program1.trace \
+  ./build/program1 \
+  < results/program1.input \
+  > results/program1.stdout \
+  2> results/program1.stderr
+
+strace -tt -T -yy -s 256 \
+  -o results/program2.trace \
+  ./build/program2 \
+  < results/program2.input \
+  > results/program2.stdout \
+  2> results/program2.stderr
