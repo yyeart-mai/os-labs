@@ -1,0 +1,247 @@
+08:28:55.664663 rseq(0xe0326171f640, 0x20, 0, 0xd428bc00) = 0
+08:28:55.664695 set_robust_list(0xe0326171f000, 24) = 0
+08:28:55.664716 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+08:28:55.664734 rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+08:28:55.664764 sched_getparam(39049, [0]) = 0
+08:28:55.664797 sched_getscheduler(39049) = 0 (SCHED_OTHER)
+08:28:55.664818 sched_setscheduler(39049, SCHED_OTHER, [0]) = 0
+08:28:55.664857 prctl(PR_SET_NAME, "ZMQbg/IO/0") = 0
+08:28:55.664881 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:55.664916 getpid()                = 39047
+08:28:55.664936 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:55.664958 getpid()                = 39047
+08:28:55.664989 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.665012 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe03258e00000
+08:28:55.665053 munmap(0xe03258e00000, 52428800) = 0
+08:28:55.665079 munmap(0xe03260000000, 14680064) = 0
+08:28:55.665107 mprotect(0xe0325c000000, 135168, PROT_READ|PROT_WRITE) = 0
+08:28:55.665158 epoll_ctl(7, EPOLL_CTL_ADD, 9, {events=0, data={u32=1543506800, u64=246506896493424}}) = 0
+08:28:55.665203 epoll_ctl(7, EPOLL_CTL_MOD, 9, {events=EPOLLIN, data={u32=1543506800, u64=246506896493424}}) = 0
+08:28:55.665248 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 11
+08:28:55.665286 fcntl(11, F_GETFL)      = 0x2 (flags O_RDWR)
+08:28:55.665325 fcntl(11, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:55.665366 connect(11, {sa_family=AF_UNIX, sun_path="/tmp/os-labs6-8.gzquqm/1.sock"}, 31) = 0
+08:28:55.665406 epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data={u32=1543508448, u64=246506896495072}}) = 0
+08:28:55.665440 getsockopt(11, SOL_SOCKET, SO_ERROR, [0], [4]) = 0
+08:28:55.665484 epoll_ctl(7, EPOLL_CTL_DEL, 11, 0xe0325c0011e8) = 0
+08:28:55.665518 getsockname(11, {sa_family=AF_UNIX}, [128 => 2]) = 0
+08:28:55.665558 getpeername(11, {sa_family=AF_UNIX, sun_path="/tmp/os-labs6-8.gzquqm/1.sock"}, [128 => 32]) = 0
+08:28:55.665598 getsockopt(11, SOL_SOCKET, SO_PEERCRED, {pid=39044, uid=1000, gid=1000}, [12]) = 0
+08:28:55.665633 futex(0xe032624c37f8, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+08:28:55.665689 fcntl(11, F_GETFL)      = 0x802 (flags O_RDWR|O_NONBLOCK)
+08:28:55.665720 fcntl(11, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:55.665766 epoll_ctl(7, EPOLL_CTL_ADD, 11, {events=0, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.665801 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.665842 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.665885 recvfrom(11, 0xe0325c001988, 12, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+08:28:55.665934 getpid()                = 39047
+08:28:55.665968 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:55.666003 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, 30000, NULL, 8) = 1
+08:28:55.666039 sendto(11, "\377\0\0\0\0\0\0\0\3\177", 10, 0, NULL, 0) = 10
+08:28:55.666086 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.666124 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}], 256, 30000, NULL, 8) = 1
+08:28:55.666675 recvfrom(11, "\377\0\0\0\0\0\0\0\1\177\3", 12, 0, NULL, NULL) = 11
+08:28:55.666732 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.666783 recvfrom(11, 0xe0325c001993, 53, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+08:28:55.666820 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, 29999, NULL, 8) = 1
+08:28:55.666868 sendto(11, "\3\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 54, 0, NULL, 0) = 54
+08:28:55.666914 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.666959 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}], 256, 29999, NULL, 8) = 1
+08:28:55.667197 recvfrom(11, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, NULL) = 53
+08:28:55.667245 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.667275 recvfrom(11, "\4)\5READY\vSocket-Type\0\0\0\6ROUTER\10Identity\0\0\0\0", 8192, 0, NULL, NULL) = 43
+08:28:55.667338 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, 29999, NULL, 8) = 1
+08:28:55.667385 getpid()                = 39047
+08:28:55.667440 write(10, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.667477 sendto(11, "\4+\5READY\vSocket-Type\0\0\0\6DEALER\10Identity\0\0\0\00220", 45, 0, NULL, 0) = 45
+08:28:55.667507 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:55.667528 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.667547 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:55.667689 getpid()                = 39047
+08:28:55.667720 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:55.667749 getpid()                = 39047
+08:28:55.667779 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.667810 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.667833 sendto(11, "\0\20\0\0\0\0\24\0\0\0\2\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:55.667861 getpid()                = 39047
+08:28:55.667891 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:55.667917 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:55.667960 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.667998 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543506800, u64=246506896493424}}], 256, -1, NULL, 8) = 1
+08:28:55.673647 accept4(9, NULL, NULL, SOCK_CLOEXEC) = 12
+08:28:55.673692 getsockname(12, {sa_family=AF_UNIX, sun_path="/tmp/os-labs6-8.gzquqm/2.sock"}, [128 => 32]) = 0
+08:28:55.673744 getpeername(12, {sa_family=AF_UNIX}, [128 => 2]) = 0
+08:28:55.673793 getpeername(12, {sa_family=AF_UNIX}, [128 => 2]) = 0
+08:28:55.673825 getsockopt(12, SOL_SOCKET, SO_PEERCRED, {pid=39050, uid=1000, gid=1000}, [12]) = 0
+08:28:55.673861 fcntl(12, F_GETFL)      = 0x2 (flags O_RDWR)
+08:28:55.673904 fcntl(12, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:55.673968 getpid()                = 39047
+08:28:55.674110 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.674160 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:55.674322 getpid()                = 39047
+08:28:55.674365 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:55.674515 getpid()                = 39047
+08:28:55.674636 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.674724 epoll_ctl(7, EPOLL_CTL_ADD, 12, {events=0, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.674850 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.674920 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.674955 recvfrom(12, "\377\0\0\0\0\0\0\0\3\177", 12, 0, NULL, NULL) = 10
+08:28:55.675144 recvfrom(12, 0xe0325c011622, 2, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+08:28:55.675327 getpid()                = 39047
+08:28:55.675370 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:55.675432 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543575216, u64=246506896561840}}], 256, 30000, NULL, 8) = 1
+08:28:55.675471 sendto(12, "\377\0\0\0\0\0\0\0\1\177\3", 11, 0, NULL, 0) = 11
+08:28:55.675526 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.675570 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}], 256, 30000, NULL, 8) = 1
+08:28:55.675745 recvfrom(12, "\3\1", 2, 0, NULL, NULL) = 2
+08:28:55.675790 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.675832 recvfrom(12, "NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 52, 0, NULL, NULL) = 52
+08:28:55.675873 recvfrom(12, 0xe0325c013e28, 8192, 0, NULL, NULL) = -1 EAGAIN (Resource temporarily unavailable)
+08:28:55.675912 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543575216, u64=246506896561840}}], 256, 30000, NULL, 8) = 1
+08:28:55.675950 sendto(12, "\1NULL\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0\0", 53, 0, NULL, 0) = 53
+08:28:55.675999 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543575216, u64=246506896561840}}], 256, 29999, NULL, 8) = 1
+08:28:55.676151 sendto(12, "\4)\5READY\vSocket-Type\0\0\0\6ROUTER\10Identity\0\0\0\0", 43, 0, NULL, 0) = 43
+08:28:55.676184 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543575216, u64=246506896561840}}], 256, 29999, NULL, 8) = 1
+08:28:55.676225 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.676263 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}], 256, 29999, NULL, 8) = 1
+08:28:55.676358 recvfrom(12, "\4+\5READY\vSocket-Type\0\0\0\6DEALER\10Identity\0\0\0\00230", 8192, 0, NULL, NULL) = 45
+08:28:55.676393 getpid()                = 39047
+08:28:55.676418 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.676462 mprotect(0xe0325c021000, 4096, PROT_READ|PROT_WRITE) = 0
+08:28:55.676510 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.676539 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.676582 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:55.676655 getpid()                = 39047
+08:28:55.676680 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:55.676708 getpid()                = 39047
+08:28:55.676736 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.676762 getpid()                = 39047
+08:28:55.676800 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:55.676836 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}], 256, -1, NULL, 8) = 1
+08:28:55.676875 recvfrom(12, "\0\20\0\0\0\0\36\0\0\0\3\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 18
+08:28:55.676921 getpid()                = 39047
+08:28:55.676968 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.676998 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:55.677096 getpid()                = 39047
+08:28:55.677118 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:55.677142 getpid()                = 39047
+08:28:55.677181 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.677222 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.677262 sendto(11, "\0\20\0\0\0\0\36\0\0\0\3\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:55.677308 getpid()                = 39047
+08:28:55.677338 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:55.677373 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:55.677407 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.677436 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:55.687417 recvfrom(11, "\1\00230\1\0\0\20\5\0\0\0\36\0\0\0\1\0\0\0\364\1\0\0\1\0\0\20\5\0\0\0\24\0\0\0\1\0\0\0\364\1\0\0", 8192, 0, NULL, NULL) = 44
+08:28:55.687475 getpid()                = 39047
+08:28:55.687507 write(10, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.687552 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:55.687840 getpid()                = 39047
+08:28:55.687865 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:55.687888 getpid()                = 39047
+08:28:55.687912 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.687938 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN|EPOLLOUT, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.687981 getpid()                = 39047
+08:28:55.688010 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.688039 sendto(12, "\1\0\0\20\5\0\0\0\36\0\0\0\1\0\0\0\364\1\0\0", 20, 0, NULL, 0) = 20
+08:28:55.688065 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.688105 sendto(11, "\0\20\6\0\0\0\24\0\0\0\1\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:55.688139 getpid()                = 39047
+08:28:55.688278 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:55.688305 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543575216, u64=246506896561840}}, {events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 2
+08:28:55.688349 epoll_ctl(7, EPOLL_CTL_MOD, 12, {events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}) = 0
+08:28:55.688391 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.688436 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}], 256, -1, NULL, 8) = 1
+08:28:55.688785 recvfrom(12, "\0\20\6\0\0\0\36\0\0\0\1\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 18
+08:28:55.688820 getpid()                = 39047
+08:28:55.688860 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.688903 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:55.689134 getpid()                = 39047
+08:28:55.689160 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:55.689183 getpid()                = 39047
+08:28:55.689206 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:55.689251 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.689286 sendto(11, "\0\20\6\0\0\0\36\0\0\0\1\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:55.689304 getpid()                = 39047
+08:28:55.689323 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:55.689351 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:55.689387 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:55.689415 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:56.222626 getpid()                = 39047
+08:28:56.222705 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:56.222788 getpid()                = 39047
+08:28:56.222882 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:56.223135 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:56.223339 sendto(11, "\0\20\6\0\0\0\24\0\0\0\1\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:56.223505 getpid()                = 39047
+08:28:56.223719 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:56.223822 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:56.223981 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:56.224173 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}], 256, -1, NULL, 8) = 1
+08:28:56.224811 recvfrom(12, "\0\20\6\0\0\0\36\0\0\0\1\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 18
+08:28:56.224962 getpid()                = 39047
+08:28:56.225547 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:56.225794 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:56.228985 getpid()                = 39047
+08:28:56.229161 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:56.229347 getpid()                = 39047
+08:28:56.229447 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:56.229541 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:56.229684 sendto(11, "\0\20\6\0\0\0\36\0\0\0\1\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:56.229882 getpid()                = 39047
+08:28:56.230043 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:56.230182 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:56.230266 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:56.230325 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:56.751007 getpid()                = 39047
+08:28:56.751163 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:56.751339 getpid()                = 39047
+08:28:56.751491 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:56.751708 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:56.751851 sendto(11, "\0\20\6\0\0\0\24\0\0\0\1\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:56.752049 getpid()                = 39047
+08:28:56.752213 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:56.752357 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}, {events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 2
+08:28:56.752513 recvfrom(12, "\0\20\6\0\0\0\36\0\0\0\1\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 18
+08:28:56.752744 getpid()                = 39047
+08:28:56.752853 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:56.752957 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:56.753108 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:56.755069 getpid()                = 39047
+08:28:56.755355 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:56.755506 getpid()                = 39047
+08:28:56.755657 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:56.755820 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:56.755944 sendto(11, "\0\20\6\0\0\0\36\0\0\0\1\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:56.756135 getpid()                = 39047
+08:28:56.756238 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:56.756328 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:56.756448 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:56.756555 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:57.277135 getpid()                = 39047
+08:28:57.277412 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:57.277791 getpid()                = 39047
+08:28:57.278077 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:57.278287 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:57.278429 sendto(11, "\0\20\6\0\0\0\24\0\0\0\1\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:57.278731 getpid()                = 39047
+08:28:57.279005 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:57.279176 epoll_pwait(7, [{events=EPOLLIN, data={u32=1543575216, u64=246506896561840}}, {events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 2
+08:28:57.279295 recvfrom(12, "\0\20\6\0\0\0\36\0\0\0\1\0\0\0\0\0\0\0", 8192, 0, NULL, NULL) = 18
+08:28:57.279510 getpid()                = 39047
+08:28:57.279656 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:57.279803 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:57.279996 epoll_pwait(7, [{events=EPOLLIN, data={u32=1233061152, u64=211906329511200}}], 256, -1, NULL, 8) = 1
+08:28:57.281277 getpid()                = 39047
+08:28:57.281369 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=6, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:57.281465 getpid()                = 39047
+08:28:57.281504 read(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:57.281540 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN|EPOLLOUT, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:57.281624 sendto(11, "\0\20\6\0\0\0\36\0\0\0\1\0\0\0\0\0\0\0", 18, 0, NULL, 0) = 18
+08:28:57.281679 getpid()                = 39047
+08:28:57.281741 ppoll([{fd=6, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:57.281806 epoll_pwait(7, [{events=EPOLLOUT, data={u32=1543511136, u64=246506896497760}}], 256, -1, NULL, 8) = 1
+08:28:57.281950 epoll_ctl(7, EPOLL_CTL_MOD, 11, {events=EPOLLIN, data={u32=1543511136, u64=246506896497760}}) = 0
+08:28:57.282088 epoll_pwait(7,  <unfinished ...>) = ?
+08:28:57.439095 +++ killed by SIGKILL +++

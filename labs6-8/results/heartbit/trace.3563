@@ -1,0 +1,61 @@
+14:43:44.403383 rseq(0xfaf31388f640, 0x20, 0, 0xd428bc00) = 0
+14:43:44.403461 set_robust_list(0xfaf31388f000, 24) = 0
+14:43:44.403538 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+14:43:44.403619 rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+14:43:44.403708 sched_getparam(3563, [0]) = 0
+14:43:44.403794 sched_getscheduler(3563) = 0 (SCHED_OTHER)
+14:43:44.403898 sched_setscheduler(3563, SCHED_OTHER, [0]) = 0
+14:43:44.403984 prctl(PR_SET_NAME, "ZMQbg/Reaper") = 0
+14:43:44.404063 epoll_pwait(5, [{events=EPOLLIN, data={u32=2629189200, u64=210043709832784}}], 256, -1, NULL, 8) = 1
+14:43:44.456330 getpid()                = 3562
+14:43:44.456375 getpid()                = 3562
+14:43:44.456416 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+14:43:44.456451 getpid()                = 3562
+14:43:44.456491 read(4, "\1\0\0\0\0\0\0\0", 8) = 8
+14:43:44.456532 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfaf304000000
+14:43:44.456571 munmap(0xfaf308000000, 67108864) = 0
+14:43:44.456605 mprotect(0xfaf304000000, 135168, PROT_READ|PROT_WRITE) = 0
+14:43:44.456643 epoll_ctl(5, EPOLL_CTL_ADD, 8, {events=0, data={u32=67111792, u64=275921651108720}}) = 0
+14:43:44.456678 epoll_ctl(5, EPOLL_CTL_MOD, 8, {events=EPOLLIN, data={u32=67111792, u64=275921651108720}}) = 0
+14:43:44.456720 getpid()                = 3562
+14:43:44.456759 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+14:43:44.456810 getpid()                = 3562
+14:43:44.456848 getpid()                = 3562
+14:43:44.456886 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+14:43:44.456927 epoll_pwait(5, [{events=EPOLLIN, data={u32=67111792, u64=275921651108720}}], 256, -1, NULL, 8) = 1
+14:43:44.456967 getpid()                = 3562
+14:43:44.457005 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+14:43:44.457044 getpid()                = 3562
+14:43:44.457077 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+14:43:44.457120 getpid()                = 3562
+14:43:44.457159 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+14:43:44.457209 getpid()                = 3562
+14:43:44.457247 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+14:43:44.457292 epoll_pwait(5, [{events=EPOLLIN, data={u32=67111792, u64=275921651108720}}], 256, -1, NULL, 8) = 1
+14:43:44.457457 getpid()                = 3562
+14:43:44.457473 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+14:43:44.457494 getpid()                = 3562
+14:43:44.457533 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+14:43:44.457579 getpid()                = 3562
+14:43:44.457610 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+14:43:44.457657 epoll_ctl(5, EPOLL_CTL_DEL, 8, 0xfaf304000b78) = 0
+14:43:44.457699 getpid()                = 3562
+14:43:44.457739 write(4, "\1\0\0\0\0\0\0\0", 8) = 8
+14:43:44.457775 close(8)                = 0
+14:43:44.457821 epoll_pwait(5, [{events=EPOLLIN, data={u32=2629189200, u64=210043709832784}}], 256, -1, NULL, 8) = 1
+14:43:44.457866 getpid()                = 3562
+14:43:44.457909 getpid()                = 3562
+14:43:44.457951 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+14:43:44.457994 getpid()                = 3562
+14:43:44.458028 read(4, "\1\0\0\0\0\0\0\0", 8) = 8
+14:43:44.458063 getpid()                = 3562
+14:43:44.458101 getpid()                = 3562
+14:43:44.458134 write(3, "\1\0\0\0\0\0\0\0", 8) = 8
+14:43:44.458183 epoll_ctl(5, EPOLL_CTL_DEL, 4, 0xbf089cb63e58) = 0
+14:43:44.458218 getpid()                = 3562
+14:43:44.458255 getpid()                = 3562
+14:43:44.458294 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+14:43:44.458344 rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+14:43:44.458379 madvise(0xfaf313080000, 8314880, MADV_DONTNEED) = 0
+14:43:44.458417 exit(0)                 = ?
+14:43:44.458453 +++ exited with 0 +++

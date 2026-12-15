@@ -1,0 +1,61 @@
+14:42:43.482567 rseq(0xf36ff468f640, 0x20, 0, 0xd428bc00) = 0
+14:42:43.482654 set_robust_list(0xf36ff468f000, 24) = 0
+14:42:43.482727 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+14:42:43.482796 rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+14:42:43.482856 sched_getparam(3530, [0]) = 0
+14:42:43.482920 sched_getscheduler(3530) = 0 (SCHED_OTHER)
+14:42:43.482989 sched_setscheduler(3530, SCHED_OTHER, [0]) = 0
+14:42:43.483056 prctl(PR_SET_NAME, "ZMQbg/Reaper") = 0
+14:42:43.483157 epoll_pwait(5, [{events=EPOLLIN, data={u32=706768464, u64=204080372805200}}], 256, -1, NULL, 8) = 1
+14:42:43.531458 getpid()                = 3529
+14:42:43.531486 getpid()                = 3529
+14:42:43.531523 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+14:42:43.531563 getpid()                = 3529
+14:42:43.531602 read(4, "\1\0\0\0\0\0\0\0", 8) = 8
+14:42:43.531639 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xf36fe4000000
+14:42:43.531670 munmap(0xf36fe8000000, 67108864) = 0
+14:42:43.531701 mprotect(0xf36fe4000000, 135168, PROT_READ|PROT_WRITE) = 0
+14:42:43.531740 epoll_ctl(5, EPOLL_CTL_ADD, 8, {events=0, data={u32=3825208176, u64=267661892127600}}) = 0
+14:42:43.531782 epoll_ctl(5, EPOLL_CTL_MOD, 8, {events=EPOLLIN, data={u32=3825208176, u64=267661892127600}}) = 0
+14:42:43.531815 getpid()                = 3529
+14:42:43.531852 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+14:42:43.531902 getpid()                = 3529
+14:42:43.531935 getpid()                = 3529
+14:42:43.531967 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+14:42:43.532008 epoll_pwait(5, [{events=EPOLLIN, data={u32=3825208176, u64=267661892127600}}], 256, -1, NULL, 8) = 1
+14:42:43.532042 getpid()                = 3529
+14:42:43.532082 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+14:42:43.532118 getpid()                = 3529
+14:42:43.532167 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+14:42:43.532202 getpid()                = 3529
+14:42:43.532235 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+14:42:43.532283 getpid()                = 3529
+14:42:43.532323 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+14:42:43.532358 epoll_pwait(5, [{events=EPOLLIN, data={u32=3825208176, u64=267661892127600}}], 256, -1, NULL, 8) = 1
+14:42:43.532494 getpid()                = 3529
+14:42:43.532505 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+14:42:43.532554 getpid()                = 3529
+14:42:43.532587 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+14:42:43.532630 getpid()                = 3529
+14:42:43.532663 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+14:42:43.532703 epoll_ctl(5, EPOLL_CTL_DEL, 8, 0xf36fe4000b78) = 0
+14:42:43.532744 getpid()                = 3529
+14:42:43.532782 write(4, "\1\0\0\0\0\0\0\0", 8) = 8
+14:42:43.532826 close(8)                = 0
+14:42:43.532865 epoll_pwait(5, [{events=EPOLLIN, data={u32=706768464, u64=204080372805200}}], 256, -1, NULL, 8) = 1
+14:42:43.532908 getpid()                = 3529
+14:42:43.532948 getpid()                = 3529
+14:42:43.532982 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+14:42:43.533019 getpid()                = 3529
+14:42:43.533053 read(4, "\1\0\0\0\0\0\0\0", 8) = 8
+14:42:43.533092 getpid()                = 3529
+14:42:43.533132 getpid()                = 3529
+14:42:43.533166 write(3, "\1\0\0\0\0\0\0\0", 8) = 8
+14:42:43.533216 epoll_ctl(5, EPOLL_CTL_DEL, 4, 0xb99c2a206e58) = 0
+14:42:43.533255 getpid()                = 3529
+14:42:43.533304 getpid()                = 3529
+14:42:43.533341 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+14:42:43.533376 rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+14:42:43.533410 madvise(0xf36ff3e80000, 8314880, MADV_DONTNEED) = 0
+14:42:43.533453 exit(0)                 = ?
+14:42:43.533492 +++ exited with 0 +++

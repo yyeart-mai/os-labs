@@ -1,0 +1,10 @@
+14:42:43.514872 rseq(0xe58c5eb6f640, 0x20, 0, 0xd428bc00) = 0
+14:42:43.514907 set_robust_list(0xe58c5eb6f000, 24) = 0
+14:42:43.514929 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+14:42:43.514958 rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+14:42:43.514983 sched_getparam(3536, [0]) = 0
+14:42:43.515017 sched_getscheduler(3536) = 0 (SCHED_OTHER)
+14:42:43.515056 sched_setscheduler(3536, SCHED_OTHER, [0]) = 0
+14:42:43.515104 prctl(PR_SET_NAME, "ZMQbg/Reaper") = 0
+14:42:43.515148 epoll_pwait(5,  <unfinished ...>) = ?
+14:42:43.531035 +++ killed by SIGKILL +++

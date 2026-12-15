@@ -1,0 +1,72 @@
+08:28:50.489723 rseq(0xfe0f63eff640, 0x20, 0, 0xd428bc00) = 0
+08:28:50.489761 set_robust_list(0xfe0f63eff000, 24) = 0
+08:28:50.489801 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+08:28:50.489839 rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+08:28:50.489880 sched_getparam(39003, [0]) = 0
+08:28:50.489928 sched_getscheduler(39003) = 0 (SCHED_OTHER)
+08:28:50.489960 sched_setscheduler(39003, SCHED_OTHER, [0]) = 0
+08:28:50.489992 prctl(PR_SET_NAME, "ZMQbg/Reaper") = 0
+08:28:50.490034 epoll_pwait(5, [{events=EPOLLIN, data={u32=655687248, u64=210131930644048}}], 256, -1, NULL, 8) = 1
+08:28:50.522254 getpid()                = 39002
+08:28:50.522292 getpid()                = 39002
+08:28:50.522326 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.522366 getpid()                = 39002
+08:28:50.522405 read(4, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.522442 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfe0f54000000
+08:28:50.522488 munmap(0xfe0f58000000, 67108864) = 0
+08:28:50.522527 mprotect(0xfe0f54000000, 135168, PROT_READ|PROT_WRITE) = 0
+08:28:50.522570 epoll_ctl(5, EPOLL_CTL_ADD, 10, {events=0, data={u32=1409289072, u64=279341787253616}}) = 0
+08:28:50.522614 epoll_ctl(5, EPOLL_CTL_MOD, 10, {events=EPOLLIN, data={u32=1409289072, u64=279341787253616}}) = 0
+08:28:50.522654 getpid()                = 39002
+08:28:50.522699 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.522747 getpid()                = 39002
+08:28:50.522782 epoll_ctl(5, EPOLL_CTL_ADD, 8, {events=0, data={u32=655712448, u64=210131930669248}}) = 0
+08:28:50.522817 epoll_ctl(5, EPOLL_CTL_MOD, 8, {events=EPOLLIN, data={u32=655712448, u64=210131930669248}}) = 0
+08:28:50.522857 getpid()                = 39002
+08:28:50.522898 getpid()                = 39002
+08:28:50.522935 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.522971 epoll_pwait(5, [{events=EPOLLIN, data={u32=1409289072, u64=279341787253616}}, {events=EPOLLIN, data={u32=655712448, u64=210131930669248}}], 256, -1, NULL, 8) = 2
+08:28:50.523008 getpid()                = 39002
+08:28:50.523044 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=10, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.523084 getpid()                = 39002
+08:28:50.523116 read(10, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.523151 getpid()                = 39002
+08:28:50.523195 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.523240 getpid()                = 39002
+08:28:50.523273 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.523310 getpid()                = 39002
+08:28:50.523342 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.523381 getpid()                = 39002
+08:28:50.523416 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.523461 getpid()                = 39002
+08:28:50.523519 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.523544 epoll_ctl(5, EPOLL_CTL_DEL, 8, 0xbf1d271560c8) = 0
+08:28:50.523592 getpid()                = 39002
+08:28:50.523624 write(4, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.523658 close(8)                = 0
+08:28:50.523693 epoll_pwait(5, [{events=EPOLLIN, data={u32=1409289072, u64=279341787253616}}, {events=EPOLLIN, data={u32=655687248, u64=210131930644048}}], 256, -1, NULL, 8) = 2
+08:28:50.523729 getpid()                = 39002
+08:28:50.523766 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=10, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.523800 getpid()                = 39002
+08:28:50.523837 read(10, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.523870 getpid()                = 39002
+08:28:50.523899 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.523932 epoll_ctl(5, EPOLL_CTL_DEL, 10, 0xfe0f54000b78) = 0
+08:28:50.523968 close(10)               = 0
+08:28:50.524004 getpid()                = 39002
+08:28:50.524023 getpid()                = 39002
+08:28:50.524043 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.524071 getpid()                = 39002
+08:28:50.524102 read(4, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.524137 getpid()                = 39002
+08:28:50.524165 getpid()                = 39002
+08:28:50.524198 getpid()                = 39002
+08:28:50.524241 write(3, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.524276 epoll_ctl(5, EPOLL_CTL_DEL, 4, 0xbf1d2714fe58) = 0
+08:28:50.524295 getpid()                = 39002
+08:28:50.524323 getpid()                = 39002
+08:28:50.524362 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.524398 rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+08:28:50.524425 madvise(0xfe0f636f0000, 8314880, MADV_DONTNEED) = 0
+08:28:50.524459 exit(0)                 = ?
+08:28:50.524505 +++ exited with 0 +++

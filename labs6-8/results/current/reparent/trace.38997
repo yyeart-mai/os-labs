@@ -1,0 +1,61 @@
+08:28:50.466972 rseq(0xfe956bbbf640, 0x20, 0, 0xd428bc00) = 0
+08:28:50.467005 set_robust_list(0xfe956bbbf000, 24) = 0
+08:28:50.467025 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+08:28:50.467063 rt_sigprocmask(SIG_BLOCK, ~[RTMIN RT_1], NULL, 8) = 0
+08:28:50.467094 sched_getparam(38997, [0]) = 0
+08:28:50.467128 sched_getscheduler(38997) = 0 (SCHED_OTHER)
+08:28:50.467178 sched_setscheduler(38997, SCHED_OTHER, [0]) = 0
+08:28:50.467224 prctl(PR_SET_NAME, "ZMQbg/Reaper") = 0
+08:28:50.467255 epoll_pwait(5, [{events=EPOLLIN, data={u32=3915906640, u64=220455997275728}}], 256, -1, NULL, 8) = 1
+08:28:50.552872 getpid()                = 38996
+08:28:50.552889 getpid()                = 38996
+08:28:50.552900 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.552923 getpid()                = 38996
+08:28:50.552935 read(4, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.552966 mmap(NULL, 134217728, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xfe955c000000
+08:28:50.552995 munmap(0xfe9560000000, 67108864) = 0
+08:28:50.553031 mprotect(0xfe955c000000, 135168, PROT_READ|PROT_WRITE) = 0
+08:28:50.553066 epoll_ctl(5, EPOLL_CTL_ADD, 8, {events=0, data={u32=1543506800, u64=279917447089008}}) = 0
+08:28:50.553097 epoll_ctl(5, EPOLL_CTL_MOD, 8, {events=EPOLLIN, data={u32=1543506800, u64=279917447089008}}) = 0
+08:28:50.553137 getpid()                = 38996
+08:28:50.553173 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.553220 getpid()                = 38996
+08:28:50.553256 getpid()                = 38996
+08:28:50.553292 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.553329 epoll_pwait(5, [{events=EPOLLIN, data={u32=1543506800, u64=279917447089008}}], 256, -1, NULL, 8) = 1
+08:28:50.553364 getpid()                = 38996
+08:28:50.553397 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.553437 getpid()                = 38996
+08:28:50.553480 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.553518 getpid()                = 38996
+08:28:50.553556 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.553613 getpid()                = 38996
+08:28:50.553649 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.553689 epoll_pwait(5, [{events=EPOLLIN, data={u32=1543506800, u64=279917447089008}}], 256, -1, NULL, 8) = 1
+08:28:50.553837 getpid()                = 38996
+08:28:50.553899 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.553952 getpid()                = 38996
+08:28:50.553977 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.554011 getpid()                = 38996
+08:28:50.554049 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.554094 epoll_ctl(5, EPOLL_CTL_DEL, 8, 0xfe955c000b78) = 0
+08:28:50.554144 getpid()                = 38996
+08:28:50.554182 write(4, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.554217 close(8)                = 0
+08:28:50.554261 epoll_pwait(5, [{events=EPOLLIN, data={u32=3915906640, u64=220455997275728}}], 256, -1, NULL, 8) = 1
+08:28:50.554295 getpid()                = 38996
+08:28:50.554328 getpid()                = 38996
+08:28:50.554370 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=4, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.554416 getpid()                = 38996
+08:28:50.554456 read(4, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.554491 getpid()                = 38996
+08:28:50.554530 getpid()                = 38996
+08:28:50.554577 write(3, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.554626 epoll_ctl(5, EPOLL_CTL_DEL, 4, 0xc880e967fe58) = 0
+08:28:50.554668 getpid()                = 38996
+08:28:50.554701 getpid()                = 38996
+08:28:50.554736 ppoll([{fd=4, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.554768 rt_sigprocmask(SIG_BLOCK, ~[RT_1], NULL, 8) = 0
+08:28:50.554793 madvise(0xfe956b3b0000, 8314880, MADV_DONTNEED) = 0
+08:28:50.554826 exit(0)                 = ?
+08:28:50.554866 +++ exited with 0 +++

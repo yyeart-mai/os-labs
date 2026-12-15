@@ -1,0 +1,494 @@
+08:28:50.585082 rt_sigprocmask(SIG_BLOCK, NULL, ~[KILL STOP], 8) = 0
+08:28:50.585091 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+08:28:50.585097 execve("./build/worker", ["./build/worker", "20", "ipc:///tmp/os-labs6-8.wvNN48/2.sock", "ipc:///tmp/os-labs6-8.wvNN48/1.sock", "2"], 0xffffe8742978 /* 17 vars */) = 0
+08:28:50.585168 brk(NULL)               = 0xc65b938c1000
+08:28:50.585183 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe965f111f000
+08:28:50.585196 faccessat(AT_FDCWD, "/etc/ld.so.preload", R_OK) = -1 ENOENT (No such file or directory)
+08:28:50.585209 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585220 fstat(3, {st_mode=S_IFREG|0644, st_size=25076, ...}) = 0
+08:28:50.585232 mmap(NULL, 25076, PROT_READ, MAP_PRIVATE, 3, 0) = 0xe965f1118000
+08:28:50.585242 close(3)                = 0
+08:28:50.585254 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libzmq.so.5", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585265 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\260\10\n\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0"..., 832) = 832
+08:28:50.585276 fstat(3, {st_mode=S_IFREG|0644, st_size=659312, ...}) = 0
+08:28:50.585281 mmap(NULL, 722832, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f1035000
+08:28:50.585288 mmap(0xe965f1040000, 657296, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f1040000
+08:28:50.585295 munmap(0xe965f1035000, 45056) = 0
+08:28:50.585300 munmap(0xe965f10e1000, 18320) = 0
+08:28:50.585305 mprotect(0xe965f10ce000, 40960, PROT_NONE) = 0
+08:28:50.585311 mmap(0xe965f10d8000, 36864, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x98000) = 0xe965f10d8000
+08:28:50.585320 close(3)                = 0
+08:28:50.585325 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libc.so.6", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585332 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\360\206\2\0\0\0\0\0@\0\0\0\0\0\0\0\350:\32\0\0\0\0\0\0\0\0\0@\08\0\n\0@\0=\0<\0"..., 832) = 832
+08:28:50.585337 fstat(3, {st_mode=S_IFREG|0755, st_size=1722920, ...}) = 0
+08:28:50.585343 mmap(NULL, 1892240, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f0e72000
+08:28:50.585348 mmap(0xe965f0e80000, 1826704, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0e80000
+08:28:50.585355 munmap(0xe965f0e72000, 57344) = 0
+08:28:50.585360 munmap(0xe965f103e000, 8080) = 0
+08:28:50.585365 mprotect(0xe965f101a000, 77824, PROT_NONE) = 0
+08:28:50.585371 mmap(0xe965f102d000, 20480, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x19d000) = 0xe965f102d000
+08:28:50.585379 mmap(0xe965f1032000, 49040, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe965f1032000
+08:28:50.585387 close(3)                = 0
+08:28:50.585394 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libbsd.so.0", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585400 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\08\2\2\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0$\0#\0"..., 832) = 832
+08:28:50.585406 fstat(3, {st_mode=S_IFREG|0644, st_size=133944, ...}) = 0
+08:28:50.585412 mmap(NULL, 266312, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f0e3e000
+08:28:50.585417 mmap(0xe965f0e40000, 200776, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0e40000
+08:28:50.585424 munmap(0xe965f0e3e000, 8192) = 0
+08:28:50.585429 munmap(0xe965f0e72000, 53320) = 0
+08:28:50.585434 mprotect(0xe965f0e52000, 118784, PROT_NONE) = 0
+08:28:50.585440 mmap(0xe965f0e6f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0xe965f0e6f000
+08:28:50.585447 mmap(0xe965f0e71000, 72, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe965f0e71000
+08:28:50.585455 close(3)                = 0
+08:28:50.585460 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libsodium.so.23", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585466 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\200\2\4\0\0\0\0\0\0\0\0\0@\08\0\10\0@\0\31\0\30\0"..., 832) = 832
+08:28:50.585473 fstat(3, {st_mode=S_IFREG|0644, st_size=264384, ...}) = 0
+08:28:50.585479 mmap(NULL, 393760, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f0ddf000
+08:28:50.585484 mmap(0xe965f0de0000, 328224, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0de0000
+08:28:50.585491 munmap(0xe965f0ddf000, 4096) = 0
+08:28:50.585496 munmap(0xe965f0e31000, 57888) = 0
+08:28:50.585501 mprotect(0xe965f0e1c000, 77824, PROT_NONE) = 0
+08:28:50.585506 mmap(0xe965f0e2f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x3f000) = 0xe965f0e2f000
+08:28:50.585515 close(3)                = 0
+08:28:50.585520 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libpgm-5.3.so.0", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585527 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0X\4\5\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\31\0\30\0"..., 832) = 832
+08:28:50.585532 fstat(3, {st_mode=S_IFREG|0644, st_size=330392, ...}) = 0
+08:28:50.585538 mmap(NULL, 477064, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f0d6b000
+08:28:50.585543 mmap(0xe965f0d70000, 411528, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0d70000
+08:28:50.585549 munmap(0xe965f0d6b000, 20480) = 0
+08:28:50.585554 munmap(0xe965f0dd5000, 42888) = 0
+08:28:50.585559 mprotect(0xe965f0db4000, 110592, PROT_NONE) = 0
+08:28:50.585564 mmap(0xe965f0dcf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4f000) = 0xe965f0dcf000
+08:28:50.585579 mmap(0xe965f0dd1000, 14216, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe965f0dd1000
+08:28:50.585587 close(3)                = 0
+08:28:50.585593 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libnorm.so.1", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585599 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\1\6\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0"..., 832) = 832
+08:28:50.585605 fstat(3, {st_mode=S_IFREG|0644, st_size=395208, ...}) = 0
+08:28:50.585610 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe965f1116000
+08:28:50.585616 mmap(NULL, 1247584, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f0c3f000
+08:28:50.585622 mmap(0xe965f0c40000, 1182048, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0c40000
+08:28:50.585628 munmap(0xe965f0c3f000, 4096) = 0
+08:28:50.585633 munmap(0xe965f0d61000, 59744) = 0
+08:28:50.585638 mprotect(0xe965f0c93000, 106496, PROT_NONE) = 0
+08:28:50.585644 mmap(0xe965f0cad000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x5d000) = 0xe965f0cad000
+08:28:50.585651 mmap(0xe965f0cb1000, 719200, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe965f0cb1000
+08:28:50.585658 close(3)                = 0
+08:28:50.585664 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libgssapi_krb5.so.2", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585670 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0 \23\5\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0"..., 832) = 832
+08:28:50.585676 fstat(3, {st_mode=S_IFREG|0644, st_size=334304, ...}) = 0
+08:28:50.585681 mmap(NULL, 463760, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f0bce000
+08:28:50.585686 mmap(0xe965f0bd0000, 398224, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0bd0000
+08:28:50.585693 munmap(0xe965f0bce000, 8192) = 0
+08:28:50.585698 munmap(0xe965f0c32000, 54160) = 0
+08:28:50.585703 mprotect(0xe965f0c1e000, 65536, PROT_NONE) = 0
+08:28:50.585709 mmap(0xe965f0c2e000, 16384, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x4e000) = 0xe965f0c2e000
+08:28:50.585718 close(3)                = 0
+08:28:50.585723 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libstdc++.so.6", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585730 read(3, "\177ELF\2\1\1\3\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\10&(\0\0\0\0\0\0\0\0\0@\08\0\10\0@\0 \0\37\0"..., 832) = 832
+08:28:50.585735 fstat(3, {st_mode=S_IFREG|0644, st_size=2633224, ...}) = 0
+08:28:50.585741 mmap(NULL, 2714760, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f0939000
+08:28:50.585747 mmap(0xe965f0940000, 2649224, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0940000
+08:28:50.585753 munmap(0xe965f0939000, 28672) = 0
+08:28:50.585758 munmap(0xe965f0bc7000, 35976) = 0
+08:28:50.585763 mprotect(0xe965f0bad000, 32768, PROT_NONE) = 0
+08:28:50.585768 mmap(0xe965f0bb5000, 57344, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x275000) = 0xe965f0bb5000
+08:28:50.585775 mmap(0xe965f0bc3000, 15496, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe965f0bc3000
+08:28:50.585784 close(3)                = 0
+08:28:50.585790 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libgcc_s.so.1", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585796 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0@\3\2\0\0\0\0\0\0\0\0\0@\08\0\10\0@\0\34\0\33\0"..., 832) = 832
+08:28:50.585801 fstat(3, {st_mode=S_IFREG|0644, st_size=133696, ...}) = 0
+08:28:50.585807 mmap(NULL, 263104, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f08ff000
+08:28:50.585813 mmap(0xe965f0900000, 197568, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0900000
+08:28:50.585819 munmap(0xe965f08ff000, 4096) = 0
+08:28:50.585825 munmap(0xe965f0931000, 58304) = 0
+08:28:50.585830 mprotect(0xe965f091f000, 65536, PROT_NONE) = 0
+08:28:50.585835 mmap(0xe965f092f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x1f000) = 0xe965f092f000
+08:28:50.585844 close(3)                = 0
+08:28:50.585849 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libmd.so.0", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585855 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\200\1\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0"..., 832) = 832
+08:28:50.585861 fstat(3, {st_mode=S_IFREG|0644, st_size=67584, ...}) = 0
+08:28:50.585866 mmap(NULL, 196696, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f08cf000
+08:28:50.585872 mmap(0xe965f08d0000, 131160, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f08d0000
+08:28:50.585878 munmap(0xe965f08cf000, 4096) = 0
+08:28:50.585883 munmap(0xe965f08f1000, 57432) = 0
+08:28:50.585888 mprotect(0xe965f08db000, 81920, PROT_NONE) = 0
+08:28:50.585894 mmap(0xe965f08ef000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000) = 0xe965f08ef000
+08:28:50.585902 close(3)                = 0
+08:28:50.585907 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libm.so.6", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585913 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\08\1\t\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\32\0\31\0"..., 832) = 832
+08:28:50.585919 fstat(3, {st_mode=S_IFREG|0644, st_size=591800, ...}) = 0
+08:28:50.585924 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe965f1114000
+08:28:50.585930 mmap(NULL, 720920, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f081f000
+08:28:50.585936 mmap(0xe965f0820000, 655384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0820000
+08:28:50.585943 munmap(0xe965f081f000, 4096) = 0
+08:28:50.585948 munmap(0xe965f08c1000, 57368) = 0
+08:28:50.585953 mprotect(0xe965f08a5000, 106496, PROT_NONE) = 0
+08:28:50.585958 mmap(0xe965f08bf000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x8f000) = 0xe965f08bf000
+08:28:50.585966 close(3)                = 0
+08:28:50.585973 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libkrb5.so.3", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.585979 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0P\30\r\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0"..., 832) = 832
+08:28:50.585984 fstat(3, {st_mode=S_IFREG|0644, st_size=859920, ...}) = 0
+08:28:50.585990 mmap(NULL, 924080, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f073e000
+08:28:50.585995 mmap(0xe965f0740000, 858544, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0740000
+08:28:50.586002 munmap(0xe965f073e000, 8192) = 0
+08:28:50.586007 munmap(0xe965f0812000, 55728) = 0
+08:28:50.586012 mprotect(0xe965f0800000, 20480, PROT_NONE) = 0
+08:28:50.586018 mmap(0xe965f0805000, 53248, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xc5000) = 0xe965f0805000
+08:28:50.586027 close(3)                = 0
+08:28:50.586032 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libk5crypto.so.3", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586038 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0H\2\3\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0"..., 832) = 832
+08:28:50.586044 fstat(3, {st_mode=S_IFREG|0644, st_size=198920, ...}) = 0
+08:28:50.586049 mmap(NULL, 327960, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f06ef000
+08:28:50.586055 mmap(0xe965f06f0000, 262424, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f06f0000
+08:28:50.586062 munmap(0xe965f06ef000, 4096) = 0
+08:28:50.586067 munmap(0xe965f0731000, 57624) = 0
+08:28:50.586072 mprotect(0xe965f071a000, 86016, PROT_NONE) = 0
+08:28:50.586077 mmap(0xe965f072f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0x2f000) = 0xe965f072f000
+08:28:50.586085 close(3)                = 0
+08:28:50.586091 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libcom_err.so.2", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586097 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0(\1\1\0\0\0\0\0\0\0\0\0@\08\0\10\0@\0\31\0\30\0"..., 832) = 832
+08:28:50.586102 fstat(3, {st_mode=S_IFREG|0644, st_size=67432, ...}) = 0
+08:28:50.586108 mmap(NULL, 196680, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f06bf000
+08:28:50.586113 mmap(0xe965f06c0000, 131144, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f06c0000
+08:28:50.586119 munmap(0xe965f06bf000, 4096) = 0
+08:28:50.586124 munmap(0xe965f06e1000, 57416) = 0
+08:28:50.586129 mprotect(0xe965f06c3000, 114688, PROT_NONE) = 0
+08:28:50.586135 mmap(0xe965f06df000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000) = 0xe965f06df000
+08:28:50.586142 close(3)                = 0
+08:28:50.586148 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libkrb5support.so.0", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586154 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\240\3\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0"..., 832) = 832
+08:28:50.586160 fstat(3, {st_mode=S_IFREG|0644, st_size=68192, ...}) = 0
+08:28:50.586165 mmap(NULL, 197520, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f068f000
+08:28:50.586171 mmap(0xe965f0690000, 131984, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0690000
+08:28:50.586176 munmap(0xe965f068f000, 4096) = 0
+08:28:50.586182 munmap(0xe965f06b1000, 58256) = 0
+08:28:50.586186 mprotect(0xe965f069b000, 81920, PROT_NONE) = 0
+08:28:50.586192 mmap(0xe965f06af000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000) = 0xe965f06af000
+08:28:50.586200 close(3)                = 0
+08:28:50.586207 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libkeyutils.so.1", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586213 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0(\1\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\31\0\30\0"..., 832) = 832
+08:28:50.586218 fstat(3, {st_mode=S_IFREG|0644, st_size=67432, ...}) = 0
+08:28:50.586224 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe965f1112000
+08:28:50.586229 mmap(NULL, 196624, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f065f000
+08:28:50.586235 mmap(0xe965f0660000, 131088, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0660000
+08:28:50.586241 munmap(0xe965f065f000, 4096) = 0
+08:28:50.586246 munmap(0xe965f0681000, 57360) = 0
+08:28:50.586251 mprotect(0xe965f0664000, 110592, PROT_NONE) = 0
+08:28:50.586256 mmap(0xe965f067f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000) = 0xe965f067f000
+08:28:50.586265 close(3)                = 0
+08:28:50.586270 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libresolv.so.2", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586277 read(3, "\177ELF\2\1\1\0\0\0\0\0\0\0\0\0\3\0\267\0\1\0\0\0\0\0\0\0\0\0\0\0@\0\0\0\0\0\0\0\310\1\1\0\0\0\0\0\0\0\0\0@\08\0\7\0@\0\33\0\32\0"..., 832) = 832
+08:28:50.586283 fstat(3, {st_mode=S_IFREG|0644, st_size=67720, ...}) = 0
+08:28:50.586288 mmap(NULL, 206920, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_DENYWRITE, -1, 0) = 0xe965f062d000
+08:28:50.586294 mmap(0xe965f0630000, 141384, PROT_READ|PROT_EXEC, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0) = 0xe965f0630000
+08:28:50.586300 munmap(0xe965f062d000, 12288) = 0
+08:28:50.586305 munmap(0xe965f0653000, 51272) = 0
+08:28:50.586310 mprotect(0xe965f063d000, 73728, PROT_NONE) = 0
+08:28:50.586315 mmap(0xe965f064f000, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_DENYWRITE, 3, 0xf000) = 0xe965f064f000
+08:28:50.586322 mmap(0xe965f0651000, 6216, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_FIXED|MAP_ANONYMOUS, -1, 0) = 0xe965f0651000
+08:28:50.586330 close(3)                = 0
+08:28:50.586344 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe965f1110000
+08:28:50.586353 mmap(NULL, 8192, PROT_READ|PROT_WRITE, MAP_PRIVATE|MAP_ANONYMOUS, -1, 0) = 0xe965f110e000
+08:28:50.586359 set_tid_address(0xe965f1110f90) = 39017
+08:28:50.586364 set_robust_list(0xe965f1110fa0, 24) = 0
+08:28:50.586369 rseq(0xe965f11115e0, 0x20, 0, 0xd428bc00) = 0
+08:28:50.586383 mprotect(0xe965f102d000, 12288, PROT_READ) = 0
+08:28:50.586394 mprotect(0xe965f064f000, 4096, PROT_READ) = 0
+08:28:50.586401 mprotect(0xe965f067f000, 4096, PROT_READ) = 0
+08:28:50.586410 mprotect(0xe965f06af000, 4096, PROT_READ) = 0
+08:28:50.586418 mprotect(0xe965f06df000, 4096, PROT_READ) = 0
+08:28:50.586426 mprotect(0xe965f072f000, 4096, PROT_READ) = 0
+08:28:50.586446 mprotect(0xe965f0805000, 45056, PROT_READ) = 0
+08:28:50.586454 mprotect(0xe965f08bf000, 4096, PROT_READ) = 0
+08:28:50.586461 mprotect(0xe965f08ef000, 4096, PROT_READ) = 0
+08:28:50.586467 mprotect(0xe965f092f000, 4096, PROT_READ) = 0
+08:28:50.586636 mprotect(0xe965f0bb5000, 45056, PROT_READ) = 0
+08:28:50.586649 mprotect(0xe965f0c2e000, 8192, PROT_READ) = 0
+08:28:50.586668 mprotect(0xe965f0cad000, 12288, PROT_READ) = 0
+08:28:50.586676 mprotect(0xe965f0dcf000, 4096, PROT_READ) = 0
+08:28:50.586685 mprotect(0xe965f0e2f000, 4096, PROT_READ) = 0
+08:28:50.586698 mprotect(0xe965f0e6f000, 4096, PROT_READ) = 0
+08:28:50.586716 mprotect(0xe965f10d8000, 32768, PROT_READ) = 0
+08:28:50.586724 mprotect(0xc65b5cfbf000, 4096, PROT_READ) = 0
+08:28:50.586732 mprotect(0xe965f1124000, 8192, PROT_READ) = 0
+08:28:50.586741 prlimit64(0, RLIMIT_STACK, NULL, {rlim_cur=8192*1024, rlim_max=RLIM64_INFINITY}) = 0
+08:28:50.586748 munmap(0xe965f1118000, 25076) = 0
+08:28:50.586764 futex(0xe965f0bc37ec, FUTEX_WAKE_PRIVATE, 2147483647) = 0
+08:28:50.586785 getrandom("\xf4\x3e\x4a\xbc\xf1\x5c\xb8\x26", 8, GRND_NONBLOCK) = 8
+08:28:50.586791 brk(NULL)               = 0xc65b938c1000
+08:28:50.586796 brk(0xc65b938e2000)     = 0xc65b938e2000
+08:28:50.586817 rt_sigaction(SIGINT, {sa_handler=SIG_IGN, sa_mask=[], sa_flags=SA_INTERRUPT|SA_NODEFER|SA_RESETHAND|0xffffffff00000000}, {sa_handler=SIG_DFL, sa_mask=[], sa_flags=0}, 8) = 0
+08:28:50.586827 openat(AT_FDCWD, "/sys/devices/system/cpu/online", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586834 read(3, "0-1\n", 1024)  = 4
+08:28:50.586841 close(3)                = 0
+08:28:50.586846 openat(AT_FDCWD, "/sys/devices/system/cpu/possible", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586852 read(3, "0-1\n", 1024)  = 4
+08:28:50.586858 close(3)                = 0
+08:28:50.586864 getpid()                = 39017
+08:28:50.586869 sched_getaffinity(39017, 128, [0 1]) = 8
+08:28:50.586876 newfstatat(AT_FDCWD, "/etc/nsswitch.conf", {st_mode=S_IFREG|0644, st_size=526, ...}, 0) = 0
+08:28:50.586883 newfstatat(AT_FDCWD, "/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+08:28:50.586901 openat(AT_FDCWD, "/etc/nsswitch.conf", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586907 fstat(3, {st_mode=S_IFREG|0644, st_size=526, ...}) = 0
+08:28:50.586914 read(3, "# /etc/nsswitch.conf\n#\n# Example configuration of GNU Name Servi"..., 4096) = 526
+08:28:50.586923 read(3, "", 4096)       = 0
+08:28:50.586928 fstat(3, {st_mode=S_IFREG|0644, st_size=526, ...}) = 0
+08:28:50.586939 close(3)                = 0
+08:28:50.586951 openat(AT_FDCWD, "/etc/ld.so.cache", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.586957 fstat(3, {st_mode=S_IFREG|0644, st_size=25076, ...}) = 0
+08:28:50.586963 mmap(NULL, 25076, PROT_READ, MAP_PRIVATE, 3, 0) = 0xe965f1118000
+08:28:50.586968 close(3)                = 0
+08:28:50.586974 openat(AT_FDCWD, "/lib/aarch64-linux-gnu/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+08:28:50.586980 newfstatat(AT_FDCWD, "/lib/aarch64-linux-gnu/", {st_mode=S_IFDIR|0755, st_size=36864, ...}, 0) = 0
+08:28:50.586987 openat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+08:28:50.586992 newfstatat(AT_FDCWD, "/usr/lib/aarch64-linux-gnu/", {st_mode=S_IFDIR|0755, st_size=36864, ...}, 0) = 0
+08:28:50.586999 openat(AT_FDCWD, "/lib/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+08:28:50.587004 newfstatat(AT_FDCWD, "/lib/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+08:28:50.587010 openat(AT_FDCWD, "/usr/lib/libnss_db.so.2", O_RDONLY|O_CLOEXEC) = -1 ENOENT (No such file or directory)
+08:28:50.587016 newfstatat(AT_FDCWD, "/usr/lib/", {st_mode=S_IFDIR|0755, st_size=4096, ...}, 0) = 0
+08:28:50.587022 munmap(0xe965f1118000, 25076) = 0
+08:28:50.587030 openat(AT_FDCWD, "/etc/protocols", O_RDONLY|O_CLOEXEC) = 3
+08:28:50.587036 fstat(3, {st_mode=S_IFREG|0644, st_size=3144, ...}) = 0
+08:28:50.587043 lseek(3, 0, SEEK_SET)   = 0
+08:28:50.587048 read(3, "# Internet (IP) protocols\n#\n# Updated from http://www.iana.org/a"..., 4096) = 3144
+08:28:50.587058 read(3, "", 4096)       = 0
+08:28:50.587063 close(3)                = 0
+08:28:50.587071 eventfd2(0, EFD_CLOEXEC) = 3
+08:28:50.587077 fcntl(3, F_GETFL)       = 0x2 (flags O_RDWR)
+08:28:50.587082 fcntl(3, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587086 fcntl(3, F_GETFL)       = 0x802 (flags O_RDWR|O_NONBLOCK)
+08:28:50.587091 fcntl(3, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587096 getpid()                = 39017
+08:28:50.587101 getpid()                = 39017
+08:28:50.587108 getrandom("\xf7\xa3\x55\x56\x88\x91\x0c\x0d\x5b\x46\xb1\x40\xd1\x53\xd0\x92", 16, 0) = 16
+08:28:50.587114 getrandom("\x14\x10\x24\xfc\x8e\x03\xd4\xcc\x4e\x76\xc1\x49\x1d\x80\xc1\xcb", 16, 0) = 16
+08:28:50.587121 eventfd2(0, EFD_CLOEXEC) = 4
+08:28:50.587126 fcntl(4, F_GETFL)       = 0x2 (flags O_RDWR)
+08:28:50.587131 fcntl(4, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587136 fcntl(4, F_GETFL)       = 0x802 (flags O_RDWR|O_NONBLOCK)
+08:28:50.587141 fcntl(4, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587145 getpid()                = 39017
+08:28:50.587150 epoll_create1(EPOLL_CLOEXEC) = 5
+08:28:50.587156 epoll_ctl(5, EPOLL_CTL_ADD, 4, {events=0, data={u32=2475507280, u64=218096619830864}}) = 0
+08:28:50.587162 epoll_ctl(5, EPOLL_CTL_MOD, 4, {events=EPOLLIN, data={u32=2475507280, u64=218096619830864}}) = 0
+08:28:50.587167 getpid()                = 39017
+08:28:50.587173 rt_sigaction(SIGRT_1, {sa_handler=0xe965f0f026a0, sa_mask=[], sa_flags=SA_ONSTACK|SA_RESTART|SA_SIGINFO}, NULL, 8) = 0
+08:28:50.587179 rt_sigprocmask(SIG_UNBLOCK, [RTMIN RT_1], NULL, 8) = 0
+08:28:50.587184 mmap(NULL, 8454144, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xe965efe20000
+08:28:50.587190 mprotect(0xe965efe30000, 8388608, PROT_READ|PROT_WRITE) = 0
+08:28:50.587198 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+08:28:50.587203 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xe965f062eff0, parent_tid=0xe965f062eff0, exit_signal=0, stack=0xe965efe20000, stack_size=0x80e7e0, tls=0xe965f062f660} => {parent_tid=[39018]}, 88) = 39018
+08:28:50.587240 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+08:28:50.587257 eventfd2(0, EFD_CLOEXEC) = 6
+08:28:50.587278 fcntl(6, F_GETFL)       = 0x2 (flags O_RDWR)
+08:28:50.587289 fcntl(6, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587301 fcntl(6, F_GETFL)       = 0x802 (flags O_RDWR|O_NONBLOCK)
+08:28:50.587315 fcntl(6, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587331 getpid()                = 39017
+08:28:50.587343 epoll_create1(EPOLL_CLOEXEC) = 7
+08:28:50.587355 epoll_ctl(7, EPOLL_CTL_ADD, 6, {events=0, data={u32=2475509024, u64=218096619832608}}) = 0
+08:28:50.587377 epoll_ctl(7, EPOLL_CTL_MOD, 6, {events=EPOLLIN, data={u32=2475509024, u64=218096619832608}}) = 0
+08:28:50.587388 mmap(NULL, 8454144, PROT_NONE, MAP_PRIVATE|MAP_ANONYMOUS|MAP_STACK, -1, 0) = 0xe965ef610000
+08:28:50.587412 mprotect(0xe965ef620000, 8388608, PROT_READ|PROT_WRITE) = 0
+08:28:50.587430 rt_sigprocmask(SIG_BLOCK, ~[], [], 8) = 0
+08:28:50.587442 clone3({flags=CLONE_VM|CLONE_FS|CLONE_FILES|CLONE_SIGHAND|CLONE_THREAD|CLONE_SYSVSEM|CLONE_SETTLS|CLONE_PARENT_SETTID|CLONE_CHILD_CLEARTID, child_tid=0xe965efe1eff0, parent_tid=0xe965efe1eff0, exit_signal=0, stack=0xe965ef610000, stack_size=0x80e7e0, tls=0xe965efe1f660} => {parent_tid=[39019]}, 88) = 39019
+08:28:50.587489 rt_sigprocmask(SIG_SETMASK, [], NULL, 8) = 0
+08:28:50.587506 eventfd2(0, EFD_CLOEXEC) = 8
+08:28:50.587527 fcntl(8, F_GETFL)       = 0x2 (flags O_RDWR)
+08:28:50.587556 fcntl(8, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587569 fcntl(8, F_GETFL)       = 0x802 (flags O_RDWR|O_NONBLOCK)
+08:28:50.587594 fcntl(8, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587605 getpid()                = 39017
+08:28:50.587617 getpid()                = 39017
+08:28:50.587627 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.587643 unlinkat(AT_FDCWD, "/tmp/os-labs6-8.wvNN48/2.sock", 0) = -1 ENOENT (No such file or directory)
+08:28:50.587664 socket(AF_UNIX, SOCK_STREAM|SOCK_CLOEXEC, 0) = 9
+08:28:50.587682 bind(9, {sa_family=AF_UNIX, sun_path="/tmp/os-labs6-8.wvNN48/2.sock"}, 31) = 0
+08:28:50.587695 listen(9, 100)          = 0
+08:28:50.587706 getsockname(9, {sa_family=AF_UNIX, sun_path="/tmp/os-labs6-8.wvNN48/2.sock"}, [128 => 32]) = 0
+08:28:50.587713 getpid()                = 39017
+08:28:50.587718 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.587727 getpid()                = 39017
+08:28:50.587739 write(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.587756 eventfd2(0, EFD_CLOEXEC) = 10
+08:28:50.587774 fcntl(10, F_GETFL)      = 0x2 (flags O_RDWR)
+08:28:50.587789 fcntl(10, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587801 fcntl(10, F_GETFL)      = 0x802 (flags O_RDWR|O_NONBLOCK)
+08:28:50.587810 fcntl(10, F_SETFL, O_RDWR|O_NONBLOCK) = 0
+08:28:50.587820 getpid()                = 39017
+08:28:50.587832 getpid()                = 39017
+08:28:50.587841 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.587858 getpid()                = 39017
+08:28:50.587869 write(10, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.587880 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=10, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.587902 getpid()                = 39017
+08:28:50.587911 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=10, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.587928 getpid()                = 39017
+08:28:50.587945 read(10, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.587955 getpid()                = 39017
+08:28:50.587966 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.587976 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=200000000}, NULL, 0) = 1 ([{fd=10, revents=POLLIN}], left {tv_sec=0, tv_nsec=198315458})
+08:28:50.589672 getpid()                = 39017
+08:28:50.589684 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=10, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.589704 getpid()                = 39017
+08:28:50.589717 read(10, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.589734 getpid()                = 39017
+08:28:50.589743 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.589754 getpid()                = 39017
+08:28:50.589763 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.589777 getpid()                = 39017
+08:28:50.589788 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.589813 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.589837 getpid()                = 39017
+08:28:50.589859 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.589883 getpid()                = 39017
+08:28:50.589908 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.589931 getpid()                = 39017
+08:28:50.589956 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.589980 getpid()                = 39017
+08:28:50.590005 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.590035 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, NULL, NULL, 0) = 1 ([{fd=8, revents=POLLIN}])
+08:28:50.595565 getpid()                = 39017
+08:28:50.595606 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.595633 getpid()                = 39017
+08:28:50.595656 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.595679 getpid()                = 39017
+08:28:50.595694 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.595740 getpid()                = 39017
+08:28:50.595762 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.595788 getpid()                = 39017
+08:28:50.595812 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.595836 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, NULL, NULL, 0) = 1 ([{fd=8, revents=POLLIN}])
+08:28:50.596052 getpid()                = 39017
+08:28:50.596062 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.596068 getpid()                = 39017
+08:28:50.596073 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.596079 getpid()                = 39017
+08:28:50.596083 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.596089 getpid()                = 39017
+08:28:50.596094 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.596100 getpid()                = 39017
+08:28:50.596105 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.596111 getpid()                = 39017
+08:28:50.596116 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.596125 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.596136 getpid()                = 39017
+08:28:50.596146 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.596157 getpid()                = 39017
+08:28:50.596167 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.596182 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, NULL, NULL, 0) = 1 ([{fd=10, revents=POLLIN}])
+08:28:50.598239 getpid()                = 39017
+08:28:50.598266 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598282 getpid()                = 39017
+08:28:50.598294 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=10, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.598312 getpid()                = 39017
+08:28:50.598324 read(10, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.598336 getpid()                = 39017
+08:28:50.598348 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598360 getpid()                = 39017
+08:28:50.598371 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.598397 getpid()                = 39017
+08:28:50.598409 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598422 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598450 getpid()                = 39017
+08:28:50.598461 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598479 getpid()                = 39017
+08:28:50.598496 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598508 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598526 getpid()                = 39017
+08:28:50.598538 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598550 getpid()                = 39017
+08:28:50.598563 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598586 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=500000000}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=499999750})
+08:28:50.598606 getpid()                = 39017
+08:28:50.598629 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.598653 getpid()                = 39017
+08:28:50.598667 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.598697 getpid()                = 39017
+08:28:50.598717 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598738 getpid()                = 39017
+08:28:50.598757 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.598785 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=500000000}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=499676709})
+08:28:50.599154 getpid()                = 39017
+08:28:50.599167 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:50.599180 getpid()                = 39017
+08:28:50.599192 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.599198 getpid()                = 39017
+08:28:50.599210 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.599224 getpid()                = 39017
+08:28:50.599235 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.599253 getpid()                = 39017
+08:28:50.599272 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.599289 getpid()                = 39017
+08:28:50.599310 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:50.599328 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.599340 getpid()                = 39017
+08:28:50.599351 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.599371 getpid()                = 39017
+08:28:50.599384 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:50.599396 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=499000000}, NULL, 0) = 0 (Timeout)
+08:28:51.138277 getpid()                = 39017
+08:28:51.138550 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.138768 getpid()                = 39017
+08:28:51.138933 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.139130 getpid()                = 39017
+08:28:51.139342 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.139497 getpid()                = 39017
+08:28:51.139651 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:51.139905 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.140171 getpid()                = 39017
+08:28:51.140397 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.140687 getpid()                = 39017
+08:28:51.141149 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.141287 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=500000000}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=499198625})
+08:28:51.142336 getpid()                = 39017
+08:28:51.142478 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:51.142556 getpid()                = 39017
+08:28:51.142795 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:51.142969 getpid()                = 39017
+08:28:51.143142 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.143266 getpid()                = 39017
+08:28:51.143340 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.143418 getpid()                = 39017
+08:28:51.143506 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.143594 getpid()                = 39017
+08:28:51.143661 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:51.143748 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.143797 getpid()                = 39017
+08:28:51.143841 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.143931 getpid()                = 39017
+08:28:51.143987 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.144077 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=495000000}, NULL, 0) = 0 (Timeout)
+08:28:51.697799 getpid()                = 39017
+08:28:51.697974 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.698114 getpid()                = 39017
+08:28:51.698463 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.698753 getpid()                = 39017
+08:28:51.698883 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.699160 getpid()                = 39017
+08:28:51.699254 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:51.699436 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.699672 getpid()                = 39017
+08:28:51.699882 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.700060 getpid()                = 39017
+08:28:51.700230 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.700361 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=500000000}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=499097625})
+08:28:51.701462 getpid()                = 39017
+08:28:51.701558 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 1 ([{fd=8, revents=POLLIN}], left {tv_sec=0, tv_nsec=0})
+08:28:51.701683 getpid()                = 39017
+08:28:51.701776 read(8, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:51.701997 getpid()                = 39017
+08:28:51.702098 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.702196 getpid()                = 39017
+08:28:51.702335 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.702513 getpid()                = 39017
+08:28:51.702665 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.702797 getpid()                = 39017
+08:28:51.702980 write(6, "\1\0\0\0\0\0\0\0", 8) = 8
+08:28:51.703173 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.703248 getpid()                = 39017
+08:28:51.703352 ppoll([{fd=8, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.703441 getpid()                = 39017
+08:28:51.703528 ppoll([{fd=10, events=POLLIN}], 1, {tv_sec=0, tv_nsec=0}, NULL, 0) = 0 (Timeout)
+08:28:51.703661 ppoll([{fd=8, events=POLLIN}, {fd=10, events=POLLIN}], 2, {tv_sec=0, tv_nsec=496000000}, NULL, 0 <unfinished ...>) = ?
+08:28:51.864205 +++ killed by SIGKILL +++

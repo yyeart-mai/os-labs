@@ -1,0 +1,7 @@
+create 10 -1
+create 20 10
+create 30 20
+remove 20
+exec 30
+abracadabra
+abra
