@@ -1,0 +1,33 @@
+UBSAN_OPTIONS=halt_on_error=1 make BUILD=build/sanitize CFLAGS="-std=c11 -Wall -Wextra -Wpedantic -g -fsanitize=address,undefined -fno-omit-frame-pointer" test
+make[1]: Entering directory '/home/ubuntu/coursework/.experiment.rVUWukwr'
+mkdir -p build/sanitize
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -Wall -Wextra -Wpedantic -g -fsanitize=address,undefined -fno-omit-frame-pointer src/server.c src/process.c src/scheduler.c src/exchange.c  -o build/sanitize/server
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -Wall -Wextra -Wpedantic -g -fsanitize=address,undefined -fno-omit-frame-pointer src/client.c src/exchange.c  -o build/sanitize/client
+cc -D_POSIX_C_SOURCE=200809L -std=c11 -Wall -Wextra -Wpedantic -g -fsanitize=address,undefined -fno-omit-frame-pointer -Isrc tests/test_scheduler.c src/scheduler.c  -o build/sanitize/test_scheduler
+build/sanitize/test_scheduler
+CHAT_BUILD=build/sanitize python3 -m unittest discover -s tests -v
+test_backpressure (test_chat.ChatTests.test_backpressure) ... ok
+test_command_spaces_and_missing_fields (test_chat.ChatTests.test_command_spaces_and_missing_fields) ... ok
+test_crash_and_reuse (test_chat.ChatTests.test_crash_and_reuse) ... ok
+test_invalid_commands_and_long_lines (test_chat.ChatTests.test_invalid_commands_and_long_lines) ... ok
+test_login_and_eof (test_chat.ChatTests.test_login_and_eof) ... ok
+test_offline_backlog_exceeds_outbox (test_chat.ChatTests.test_offline_backlog_exceeds_outbox) ... ok
+test_offline_delivery_once (test_chat.ChatTests.test_offline_delivery_once) ... ok
+test_private_messages (test_chat.ChatTests.test_private_messages) ... ok
+test_repeated_sessions (test_chat.ChatTests.test_repeated_sessions) ... ok
+test_schedule_limit (test_chat.ChatTests.test_schedule_limit) ... ok
+test_scheduling_and_sender_exit (test_chat.ChatTests.test_scheduling_and_sender_exit) ... ok
+test_shutdown (test_chat.ChatTests.test_shutdown) ... ok
+test_terminal_aliases (test_chat.ChatTests.test_terminal_aliases) ... ok
+test_terminal_validation (test_chat.ChatTests.test_terminal_validation) ... ok
+test_client_receives_while_request_pipe_is_full (test_chat.ProtocolTests.test_client_receives_while_request_pipe_is_full) ... ok
+test_client_replaced_with_symlink (test_chat.ProtocolTests.test_client_replaced_with_symlink) ... ok
+test_fragmented_and_coalesced_input (test_chat.ProtocolTests.test_fragmented_and_coalesced_input) ... ok
+test_maximum_line_batch_and_eof (test_chat.ProtocolTests.test_maximum_line_batch_and_eof) ... ok
+test_server_on_path (test_chat.ProtocolTests.test_server_on_path) ... ok
+
+----------------------------------------------------------------------
+Ran 19 tests in 5.383s
+
+OK
+make[1]: Leaving directory '/home/ubuntu/coursework/.experiment.rVUWukwr'

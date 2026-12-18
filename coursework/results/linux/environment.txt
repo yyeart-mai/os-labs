@@ -1,0 +1,38 @@
+os-labs6-8
+Linux os-labs6-8 6.8.0-147-generic #147-Ubuntu SMP PREEMPT_DYNAMIC Thu Sep 24 11:39:52 UTC 2026 aarch64 aarch64 aarch64 GNU/Linux
+PRETTY_NAME="Ubuntu 24.04.5 LTS"
+NAME="Ubuntu"
+VERSION_ID="24.04"
+VERSION="24.04.5 LTS (Noble Numbat)"
+VERSION_CODENAME=noble
+ID=ubuntu
+ID_LIKE=debian
+HOME_URL="https://www.ubuntu.com/"
+SUPPORT_URL="https://help.ubuntu.com/"
+BUG_REPORT_URL="https://bugs.launchpad.net/ubuntu/"
+PRIVACY_POLICY_URL="https://www.ubuntu.com/legal/terms-and-policies/privacy-policy"
+UBUNTU_CODENAME=noble
+LOGO=ubuntu-logo
+2
+               total        used        free      shared  buff/cache   available
+Mem:           1.9Gi       256Mi       404Mi       1.1Mi       1.4Gi       1.7Gi
+Swap:             0B          0B          0B
+cc (Ubuntu 13.3.0-6ubuntu2~24.04.2) 13.3.0
+Copyright (C) 2023 Free Software Foundation, Inc.
+This is free software; see the source for copying conditions.  There is NO
+warranty; not even for MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.
+
+Python 3.12.3
+16a392248bc30d948d297107d2bc35a88bef3998ee2c1378d7285a120830c744  Makefile
+4a4f205ac19dd6a4193d1c5f5841dcc46154093d11e48eda368b5dab02b36fe9  src/client.c
+3f285d3c5186658e50fbae8dde6fa986019b3020515310c72b584fe19fd515f4  src/exchange.c
+5b8e7b11e6ad23f588ace7615d858f47cb5547d8cfb971e3c30b4f90c68380b2  src/exchange.h
+7974ac8bfdc4fca97f03614e2efd27861fe49ac960527e25e676fb6a59f6dbe1  src/process.c
+a6bc6f12b45329420b8241732d1c0dce3a68751dc7d1051d355a8e0da75cd26d  src/process.h
+505003ca4ae861edd3eebcce8fd2c84a7c2f85be39dfb8475e19e2624f32aecf  src/scheduler.c
+7a1f8e75e7c52023ab4d609ce9c1fd7c10e63aaa0b8e462fea09623c244bc0ad  src/scheduler.h
+8f80332dc4350ea26bed9b291fdf378f641f4e743b21252828cc3b69d057b226  src/server.c
+f1019f8c804ec45dfc97aaed600c34495bf45bee51a1cf421672872472b97bbd  tests/benchmark.py
+cfaef4363a5793685f1d9b0532080dcd27d0ae3d9a8aa22748daab8b70a654a7  tests/chat.py
+dd88b7462beb956e6149b21a586f3abcdaffd425de9f8518b189c84d0f9c0f5d  tests/test_chat.py
+9cc180eca4ef27f4404e4b57fd2d0e31e9f4a57e1fe446a76266da627795fb5b  tests/test_scheduler.c
